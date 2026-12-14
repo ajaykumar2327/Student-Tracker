@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Tracker</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<section id="login" class="login hidden">
+  <div class="login-box">
+    <img src="/static/images/logo.svg" alt="" width="56" height="56">
+    <h1>Student Tracker</h1>
+    <input id="u" placeholder="Username" autocomplete="username">
+    <input id="p" type="password" placeholder="Password" autocomplete="current-password">
+    <button id="loginBtn">Log in</button>
+    <p id="loginErr" class="err"></p>
+  </div>
+</section>
+<div id="app" class="app hidden">
+  <aside>
+    <div class="brand"><img src="/static/images/logo.svg" alt="" width="34" height="34"><span>Student Tracker</span></div>
+    <nav id="nav">
+      <button data-v="dash" class="on">Dashboard</button>
+      <button data-v="students">Students</button>
+      <button data-v="att">Attendance</button>
+      <button data-v="marks">Marks</button>
+      <button data-v="parents">Parents</button>
+    </nav>
+    <button id="logout" class="ghost">Log out</button>
+  </aside>
+  <main id="view"></main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
